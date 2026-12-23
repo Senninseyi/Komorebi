@@ -1,0 +1,15 @@
+{
+  "format": "komorebi-repository",
+  "version": 1,
+  "name": "Your repository",
+  "extensions": [
+    {
+      "id": "your-source",
+      "name": "Your source name",
+      "version": "1.0.0",
+      "lang": "en",
+      "description": "Replace this sample catalog URL with your hosted JSON catalog.",
+      "catalogUrl": "https://example.org/comics/catalog.json"
+    }
+  ]
+}

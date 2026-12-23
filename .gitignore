@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# JavaScript dependencies and generated build output
+/app/node_modules/
+/app/dist/
+
+# Rust and Swift build artifacts
+/app/target/
+/app/.swift-cache/
+/app/Komorebi
+
+# Local logs and generated screenshots
+*.log
+/checks/
+/capture/*
+!/capture/README.md
+
+# Local activity/session data
+/craft.json
+/feed.json
+/transcript.json
+/usage.json
+/inbox/
+/investigation.cany/
